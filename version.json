@@ -8,10 +8,10 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "1.5.1-admin",
-    "versionCode": 27,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v1.5.1-admin/Noor-e-Hidayah-v1.5.1-admin.apk",
-    "releaseNotesEn": "Admin Studio v1.5.1: AI Brain Dynamic Quotas (FB 4–5/day spaced, TG 7–8 w/ Silent Mode, TikTok 3–5/day, Quiet Hours 11:30 PM–5:30 AM BST), Cinematic Multi-Scene 100% Bengali Video Engine with 3-Step Animated App Mockups, Scrollable Platform-Tagged Activity Log with Filters, Unified Publisher Vault (FB/TG/TikTok + 2-Day Auto-Rotation + Full Image/Video Player), & Cleaner Admin UI.",
-    "releaseNotesBn": "অ্যাডমিন স্টুডিও v1.5.1: এআই ব্রেইন ডায়নামিক কোটা শিডিউলার (FB ৪–৫/দিন, TG ৭–৮ সাইলেন্ট মোডসহ, TikTok ৩–৫/দিন, কোয়াইট আওয়ার্স ১১:৩০ PM–৫:৩০ AM), সিনেমাটিক মাল্টি-সিন ১০০% বাংলা ভিডিও ইঞ্জিন ও ৩-ধাপের অ্যানিমেটেড অ্যাপ মকআপ, স্ক্রলেবল ও প্ল্যাটফর্ম-ট্যাগযুক্ত অ্যাক্টিভিটি লগ, ২-দিনের অটো-রোটেশনসহ ইউনিফাইড পাবলিশার ভল্ট ও পরিচ্ছন্ন অ্যাডমিন ইউআই।"
+    "versionName": "1.5.2-admin",
+    "versionCode": 28,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v1.5.2-admin/Noor-e-Hidayah-v1.5.2-admin.apk",
+    "releaseNotesEn": "Admin Studio v1.5.2: Autonomous AI Brain Executive Controller with Live 7-Day FB Analytics Learning & 100% Bengali Output Lock, 100% Algorithm-Driven Dynamic Scheduler (TG App Feature Videos + 1-Tap Delete on Every Slot + Quiet Hours Lock), Quality Critic Auto-Deny & Non-Penalty Rules, 7-Day Distinct Video Archetype Engine, Cross-Studio Persistent Audio Lock with Full Style-Change Re-Sync, & Scrollable Bottom Activity Log with Denied Filter.",
+    "releaseNotesBn": "অ্যাডমিন স্টুডিও v1.5.2: লাইভ ৭-দিনের FB অ্যানালিটিক্স লার্নিং ও ১০০% বাংলা আউটপুট লকসহ অটোনোমাস এআই ব্রেইন এক্সিকিউটিভ কন্ট্রোলার, ১০০% অ্যালগরিদম-চালিত ডায়নামিক শিডিউলার (TG অ্যাপ ভিডিও + প্রতিটি স্লটে ১-ট্যাপ ডিলিট + কোয়াইট আওয়ার্স লক), কোয়ালিটি ক্রিটিক অটো-ডিনাই ও নন-পেনাল্টি নিয়ম, ৭-দিনের ভিন্ন ভিডিও এডিটিং স্টাইল ইঞ্জিন, ক্রস-স্টুডিও অডিও লক ও স্টাইল-চেঞ্জ অডিও সিঙ্ক, এবং নিচে স্ক্রলেবল অ্যাক্টিভিটি লগ (ডিনাইড ফিল্টারসহ)।"
   }
 }
