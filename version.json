@@ -8,10 +8,10 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "1.5.0-admin",
-    "versionCode": 26,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v1.5.0-admin/Noor-e-Hidayah-v1.5.0-admin.apk",
-    "releaseNotesEn": "Admin Studio v1.5.0: Critical Facebook Pre-Publish Sanitizer & Critic-note isolation, duplicate workflow cleanup, Universal Auto-Detect AI Key Manager (Gemini/OpenAI/Claude/DeepSeek/Grok/Groq/OpenRouter), Brain Smart Audio Director with cross-studio anti-duplicate lock, Brain Image & Carousel Director (platform sizing & dynamic palettes), and Separated FB/TG/TikTok Schedules with 1-tap TikTok Publish Queue.",
-    "releaseNotesBn": "অ্যাডমিন স্টুডিও v1.5.0: ফেসবুক প্রি-পাবলিশ স্যানিটাইজার ও ক্রিটিক নোট আইসোলেশন, ডুপ্লিকেট ওয়ার্কফ্লো রিমুভ, ইউনিভার্সাল অটো-ডিটেক্ট AI কী ম্যানেজার, ক্রস-স্টুডিও ইউনিক অডিও ডিরেক্টর, প্ল্যাটফর্ম-ভিত্তিক ইমেজ/ক্যারোসেল ও ডায়নামিক থিম ডিরেক্টর এবং ফেসবুক, টেলিগ্রাম ও টিকটকের আলাদা শিডিউলসহ ১-ট্যাপ টিকটক পাবলিশ কিউ।"
+    "versionName": "1.5.1-admin",
+    "versionCode": 27,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v1.5.1-admin/Noor-e-Hidayah-v1.5.1-admin.apk",
+    "releaseNotesEn": "Admin Studio v1.5.1: AI Brain Dynamic Quotas (FB 4–5/day spaced, TG 7–8 w/ Silent Mode, TikTok 3–5/day, Quiet Hours 11:30 PM–5:30 AM BST), Cinematic Multi-Scene 100% Bengali Video Engine with 3-Step Animated App Mockups, Scrollable Platform-Tagged Activity Log with Filters, Unified Publisher Vault (FB/TG/TikTok + 2-Day Auto-Rotation + Full Image/Video Player), & Cleaner Admin UI.",
+    "releaseNotesBn": "অ্যাডমিন স্টুডিও v1.5.1: এআই ব্রেইন ডায়নামিক কোটা শিডিউলার (FB ৪–৫/দিন, TG ৭–৮ সাইলেন্ট মোডসহ, TikTok ৩–৫/দিন, কোয়াইট আওয়ার্স ১১:৩০ PM–৫:৩০ AM), সিনেমাটিক মাল্টি-সিন ১০০% বাংলা ভিডিও ইঞ্জিন ও ৩-ধাপের অ্যানিমেটেড অ্যাপ মকআপ, স্ক্রলেবল ও প্ল্যাটফর্ম-ট্যাগযুক্ত অ্যাক্টিভিটি লগ, ২-দিনের অটো-রোটেশনসহ ইউনিফাইড পাবলিশার ভল্ট ও পরিচ্ছন্ন অ্যাডমিন ইউআই।"
   }
 }
