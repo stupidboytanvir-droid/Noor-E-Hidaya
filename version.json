@@ -8,11 +8,11 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "2.0.1-admin",
-    "versionCode": 29,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.0.1-admin/Noor-e-Hidayah-v2.0.1-admin.apk",
-    "releaseNotesEn": "Noor-e-Hidayah V2.0 Admin Studio: Free-Tier RTDB & GitHub Actions architecture, Verified Islamic Source Lock, Master Prompt Version Manager, 12-Point Video Quality Inspector, 7 App Video & 10 Islamic Reels archetypes with incremental scene cache, shared Job State Machine & server-side Kill Switch, AES-256-GCM Backup v4 with pre-restore validation & rollback, separate Media/Metadata Vault retention with pin protection, strict BST quiet hours, hardened Comment Safety with Fatwa human-review escalation, and low-end 720p Safe Mode.",
-    "releaseNotesBn": "নূর-ই-হিদায়াহ V2.0 এডমিন স্টুডিও: ফ্রি-টিয়ার RTDB ও GitHub Actions সাপোর্ট, ভেরিফায়েড ইসলামিক সোর্স লক, মাস্টার প্রম্পট ভার্সন ম্যানেজার, ১২-পয়েন্ট ভিডিও কোয়ালিটি ইন্সপেক্টর, ৭টি অ্যাপ ভিডিও ও ১০টি ইসলামিক রিলস আর্কিটাইপ (ইনক্রিমেন্টাল সিন ক্যাশসহ), শেয়ার্ড জব স্টেট মেশিন ও সার্ভার-সাইড কিল সুইচ, AES-256-GCM ব্যাকআপ v4 (ভ্যালিডেশন ও রোলব্যাকসহ), আলাদা মিডিয়া ও মেটাডেটা ভল্ট রিটেনশন, BST কোয়ায়েট আওয়ার্স, ফতোয়া হিউম্যান-রিভিউ কমেন্ট সেফটি এবং লো-এন্ড ডিভাইসের জন্য 720p সেফ মোড।",
-    "releaseNotes": "v2.0.1-admin: Deduplicated Analytics Hub & AI Brain Hub (single Command Center, single Kill Switch, subtle amber quota auto-switch badge), 5-Step Guided Workflow in both App Video & Reels Studios (removed legacy shuffle buttons, collapsed advanced accordions), wired Scene Editor & 12-Point QC to real Android MP4 encoding with Publisher Vault auto-sync."
+    "versionName": "2.0.2-admin",
+    "versionCode": 30,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.0.2-admin/Noor-e-Hidayah-v2.0.2-admin.apk",
+    "releaseNotesEn": "Noor-e-Hidayah v2.0.2-admin: P0 Auto-Pilot safety guards (Critic rejection fix, pre-planner Kill Switch, Cloud force_run guard, TikTok Carousel Critic), live V2 Memory Core wiring into video studios & AI Brain prompts, Android-to-Cloud deleted-slot tombstones & SharedJobOrchestratorV2 sync, accurate Video QC expectedDurationSec forwarding, authenticated RTDB provider sync, and fail-closed background admin session verification.",
+    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.0.2-admin: P0 অটো-পাইলট সেফটি ফিক্স (ক্রিটিক রিজেকশন, ডেইলি প্ল্যানারের আগে কিল সুইচ, ক্লাউড force_run গার্ড ও টিকটক ক্যারোজেল ক্রিটিক), V2 মেমোরি কোর লাইভ ওয়্যারিং, ফোন-ক্লাউড ডিলিটেড স্লট টুম্বস্টোন ও শেয়ার্ড জব সিঙ্ক, সঠিক Video QC ডিউরেশন চেক এবং হার্ডেন্ড এডমিন অথেন্টিকেশন।",
+    "releaseNotes": "v2.0.2-admin: P0-1..4 fixes + Unified V1.5/V2 Memory Core live wiring, Android-to-Cloud deleted_slot_tombstones & SharedJobOrchestratorV2 sync, real Video QC expectedDurationSec forwarding, authenticated RTDB ai_providers sync, and fail-closed background admin session checks."
   }
 }
