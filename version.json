@@ -8,10 +8,11 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "2.0.0-admin",
-    "versionCode": 28,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.0.0-admin/Noor-e-Hidayah-v2.0.0-admin.apk",
+    "versionName": "2.0.1-admin",
+    "versionCode": 29,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.0.1-admin/Noor-e-Hidayah-v2.0.1-admin.apk",
     "releaseNotesEn": "Noor-e-Hidayah V2.0 Admin Studio: Free-Tier RTDB & GitHub Actions architecture, Verified Islamic Source Lock, Master Prompt Version Manager, 12-Point Video Quality Inspector, 7 App Video & 10 Islamic Reels archetypes with incremental scene cache, shared Job State Machine & server-side Kill Switch, AES-256-GCM Backup v4 with pre-restore validation & rollback, separate Media/Metadata Vault retention with pin protection, strict BST quiet hours, hardened Comment Safety with Fatwa human-review escalation, and low-end 720p Safe Mode.",
-    "releaseNotesBn": "নূর-ই-হিদায়াহ V2.0 এডমিন স্টুডিও: ফ্রি-টিয়ার RTDB ও GitHub Actions সাপোর্ট, ভেরিফায়েড ইসলামিক সোর্স লক, মাস্টার প্রম্পট ভার্সন ম্যানেজার, ১২-পয়েন্ট ভিডিও কোয়ালিটি ইন্সপেক্টর, ৭টি অ্যাপ ভিডিও ও ১০টি ইসলামিক রিলস আর্কিটাইপ (ইনক্রিমেন্টাল সিন ক্যাশসহ), শেয়ার্ড জব স্টেট মেশিন ও সার্ভার-সাইড কিল সুইচ, AES-256-GCM ব্যাকআপ v4 (ভ্যালিডেশন ও রোলব্যাকসহ), আলাদা মিডিয়া ও মেটাডেটা ভল্ট রিটেনশন, BST কোয়ায়েট আওয়ার্স, ফতোয়া হিউম্যান-রিভিউ কমেন্ট সেফটি এবং লো-এন্ড ডিভাইসের জন্য 720p সেফ মোড।"
+    "releaseNotesBn": "নূর-ই-হিদায়াহ V2.0 এডমিন স্টুডিও: ফ্রি-টিয়ার RTDB ও GitHub Actions সাপোর্ট, ভেরিফায়েড ইসলামিক সোর্স লক, মাস্টার প্রম্পট ভার্সন ম্যানেজার, ১২-পয়েন্ট ভিডিও কোয়ালিটি ইন্সপেক্টর, ৭টি অ্যাপ ভিডিও ও ১০টি ইসলামিক রিলস আর্কিটাইপ (ইনক্রিমেন্টাল সিন ক্যাশসহ), শেয়ার্ড জব স্টেট মেশিন ও সার্ভার-সাইড কিল সুইচ, AES-256-GCM ব্যাকআপ v4 (ভ্যালিডেশন ও রোলব্যাকসহ), আলাদা মিডিয়া ও মেটাডেটা ভল্ট রিটেনশন, BST কোয়ায়েট আওয়ার্স, ফতোয়া হিউম্যান-রিভিউ কমেন্ট সেফটি এবং লো-এন্ড ডিভাইসের জন্য 720p সেফ মোড।",
+    "releaseNotes": "v2.0.1-admin: Deduplicated Analytics Hub & AI Brain Hub (single Command Center, single Kill Switch, subtle amber quota auto-switch badge), 5-Step Guided Workflow in both App Video & Reels Studios (removed legacy shuffle buttons, collapsed advanced accordions), wired Scene Editor & 12-Point QC to real Android MP4 encoding with Publisher Vault auto-sync."
   }
 }
