@@ -8,11 +8,11 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "2.0.2-admin",
-    "versionCode": 30,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.0.2-admin/Noor-e-Hidayah-v2.0.2-admin.apk",
-    "releaseNotesEn": "Noor-e-Hidayah v2.0.2-admin: P0 Auto-Pilot safety guards (Critic rejection fix, pre-planner Kill Switch, Cloud force_run guard, TikTok Carousel Critic), live V2 Memory Core wiring into video studios & AI Brain prompts, Android-to-Cloud deleted-slot tombstones & SharedJobOrchestratorV2 sync, accurate Video QC expectedDurationSec forwarding, authenticated RTDB provider sync, and fail-closed background admin session verification.",
-    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.0.2-admin: P0 অটো-পাইলট সেফটি ফিক্স (ক্রিটিক রিজেকশন, ডেইলি প্ল্যানারের আগে কিল সুইচ, ক্লাউড force_run গার্ড ও টিকটক ক্যারোজেল ক্রিটিক), V2 মেমোরি কোর লাইভ ওয়্যারিং, ফোন-ক্লাউড ডিলিটেড স্লট টুম্বস্টোন ও শেয়ার্ড জব সিঙ্ক, সঠিক Video QC ডিউরেশন চেক এবং হার্ডেন্ড এডমিন অথেন্টিকেশন।",
-    "releaseNotes": "v2.0.2-admin: P0-1..4 fixes + Unified V1.5/V2 Memory Core live wiring, Android-to-Cloud deleted_slot_tombstones & SharedJobOrchestratorV2 sync, real Video QC expectedDurationSec forwarding, authenticated RTDB ai_providers sync, and fail-closed background admin session checks."
+    "versionName": "2.1.0-admin",
+    "versionCode": 32,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.1.0-admin/Noor-e-Hidayah-v2.1.0-admin.apk",
+    "releaseNotesEn": "Noor-e-Hidayah v2.1.0-admin: Strict QC Gate eliminating duplicate vault entries (single QC Passed • Ready entry), Smart Islamic Reference Trigger, Dynamic App Feature Registry (Zakat Calculator, Hijri Calendar, Audio Recitation + custom features synced to RTDB), Feature Media Vault (screenshots + 5-15s MP4 screen-recordings), non-repeating JSON template auto-pick, Image/Carousel vertical centering + mandatory Bengali transliteration + swipe badges, Pro Video editing polish (bezel halo, radial vignette, 0.5s/1.5s audio fade), Strict Halal Background & No-Women Visual Guard (Android + Cloud), and Live BST Jummah Window Guard.",
+    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.1.0-admin: Strict QC Gate (ভল্টে ডুপ্লিকেট এন্ট্রি বন্ধ ও একমাত্র QC Passed • Ready সংরক্ষণ), স্মার্ট ইসলামিক রেফারেন্স ট্রিগার, ডাইনামিক অ্যাপ ফিচার রেজিস্ট্রি (যাকাত, হিজরি ক্যালেন্ডার, অডিও তিলাওয়াত + কাস্টম ফিচার), ফিচার মিডিয়া ভল্ট (স্ক্রিনশট + ৫-১৫ সেকেন্ডের MP4 ক্লিপ), নন-রিপিটিং JSON টেমপ্লেট অটো-পিক, কার্ড/ক্যারোজেল ডিজাইন পলিশ (ভার্টিক্যাল সেন্টারিং, আরবির বাংলা উচ্চারণ ও সোয়াইপ ব্যাজ), প্রো ভিডিও এডিটিং (০.৫/১.৫ সেকেন্ড অডিও ফেড), এবং কঠোর হালাল ভিজ্যুয়াল ও নো-ওমেন গার্ড।",
+    "releaseNotes": "v2.1.0-admin: Strict QC Gate, Smart Islamic Reference Trigger, Dynamic App Feature Registry, Feature Media Vault (PNG/JPG + 5-15s MP4 clips), AI Auto-Pick JSON Templates, Image/Carousel centering & Bengali transliteration, Pro Video polish (0.5s/1.5s audio fade, radial vignette, bezel halo), Strict Halal & No-Women Visual Guard, and Live BST Jummah Guard."
   }
 }
