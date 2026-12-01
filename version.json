@@ -8,11 +8,12 @@
     "mandatoryAfterDismissals": 3
   },
   "adminRelease": {
-    "versionName": "2.1.1-admin",
-    "versionCode": 33,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.1.1-admin/Noor-e-Hidayah-v2.1.1-admin.apk",
+    "versionName": "2.1.2-admin",
+    "versionCode": 34,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.1.2-admin/Noor-e-Hidayah-v2.1.2-admin.apk",
     "releaseNotesEn": "Noor-e-Hidayah v2.1.1-admin: Pre-Render AI Self-Healing Critic (up to 3 retries auto-fixing missing Surah:Ayah/Hadith numbers before rendering), 100% clear simple Bangla UI messages & critic notes, Unified Single Render Pipeline + Strict QC Gate, Cloudinary Cloud-First Vault (4 folders mirrored to RTDB, AI Brain inventory injection, direct HTTPS URL publishing to FB/TG, Server-First Cloud Render jobs, hard-guarded rendered-only auto-cleanup), dedicated Cloud Vault tab + on-demand phone save (including multi-slide Carousel batch save), smooth 30fps MP4 playback & looping with audio loudnorm/fades & zero-crop FitInside framing, Cloud Bangla conjunct (HarfBuzz/RAQM) & Arabic RTL shaping, and Full JSON Backup & Restore (Schema v5).",
     "releaseNotesBn": "নূর-ই-হিদায়াহ v2.1.1-admin: রেন্ডারের আগে স্বয়ংক্রিয় এআই স্ক্রিপ্ট ও হাদিস/আয়াত সূত্র সংশোধন (সর্বোচ্চ ৩ বার চেষ্টা), সম্পূর্ণ সহজ ও পরিষ্কার বাংলা ইউআই বার্তা ও ক্রিটিক নোট, একক রেন্ডার পাইপলাইন ও কঠোর মান যাচাই গেট, ক্লাউডিনারি ক্লাউড-ফার্স্ট ভল্ট (৪টি ফোল্ডার, এআই ব্রেইন ইনভেন্টরি, সরাসরি HTTPS লিংকে FB/TG পাবলিশ ও সার্ভার-ফার্স্ট রেন্ডার), আলাদা Cloud Vault ট্যাব ও প্রয়োজনে ফোনে সেভ (মাল্টি-স্লাইড ক্যারোজেলসহ), মসৃণ ৩০ এফপিএস এমপি৪ প্লেব্যাক ও লুপিং, ক্লাউডে নিখুঁত বাংলা যুক্তবর্ণ ও আরবি ডান-থেকে-বাম রেন্ডারিং এবং সম্পূর্ণ ব্যাকআপ ও রিস্টোর (স্কিমা v5)।",
-    "releaseNotes": "v2.1.1-admin: রেন্ডারের আগে স্বয়ংক্রিয় এআই স্ক্রিপ্ট সংশোধন, সহজ বাংলা স্ট্যাটাস/ক্রিটিক নোট, ক্লাউডিনারি ক্লাউড ভল্ট ও সরাসরি পাবলিশিং, আলাদা Cloud Vault ট্যাব + অন-ডিমান্ড ফোনে সেভ, মসৃণ ৩০fps ভিডিও প্লেব্যাক, ক্লাউডে বাংলা যুক্তবর্ণ (RAQM) ও আরবি RTL রেন্ডারিং এবং পূর্ণ JSON ব্যাকআপ (v5)।"
+    "releaseNotes": "v2.1.2-admin: Fixed Cloud Vault tab routing & cloudinary_cache FileProvider crash, wired real Cloud Render dispatch + live Bangla progress, fast 12-point Video QC (~10-18s), strict Ready/TikTok Queue vs Published separation, Universal 13-provider AI Key Auto-Detector & Live AI Credit/Quota Dashboard, AI Viral Comment Generator + active A/B Experiment Lab, Live Cloudinary Usage Meter, ImageKit.io Dual-Sync Backup & Auto-Failover, SAF Folder/Multi-Select Device Audio Uploader, and Schema v6 JSON Backup/Restore.",
+    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.1.2-admin/Noor-e-Hidayah-v2.1.2-admin.apk"
   }
 }
