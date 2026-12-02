@@ -1,8 +1,17 @@
 {
+  "versionName": "2.2.0",
+  "versionCode": 37,
+  "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk",
+  "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk",
+  "releaseNotes": "নূর-এ-হেদায়াহ v2.2.0: দ্রুততর অ্যাপ লোডিং, হালকা APK সাইজ, আরও স্মুথ ইউআই এবং কুরআন, নামাজের সময় ও ইসলামিক ফিচারগুলোতে সার্বিক পারফরম্যান্স ও স্ট্যাবিলিটি উন্নয়ন।",
+  "releaseNotesEn": "Noor-e-Hidayah v2.2.0: Faster app startup, lighter APK size, smoother UI polish, and overall stability improvements across Quran, Prayer Times, and Daily Tools.",
+  "releaseNotesBn": "নূর-এ-হেদায়াহ v2.2.0: দ্রুততর অ্যাপ লোডিং, হালকা APK সাইজ, আরও স্মুথ ইউআই এবং কুরআন, নামাজের সময় ও ইসলামিক ফিচারগুলোতে সার্বিক পারফরম্যান্স ও স্ট্যাবিলিটি উন্নয়ন।",
+  "mandatoryAfterDismissals": 3,
   "publicRelease": {
     "versionName": "2.2.0",
-    "versionCode": 36,
+    "versionCode": 37,
     "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk",
+    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk",
     "releaseNotesEn": "Noor-e-Hidayah v2.2.0: Faster app startup, lighter APK size, smoother UI polish, and overall stability improvements across Quran, Prayer Times, and Daily Tools.",
     "releaseNotesBn": "নূর-এ-হেদায়াহ v2.2.0: দ্রুততর অ্যাপ লোডিং, হালকা APK সাইজ, আরও স্মুথ ইউআই এবং কুরআন, নামাজের সময় ও ইসলামিক ফিচারগুলোতে সার্বিক পারফরম্যান্স ও স্ট্যাবিলিটি উন্নয়ন।",
     "mandatoryAfterDismissals": 3
