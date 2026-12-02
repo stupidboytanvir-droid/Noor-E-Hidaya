@@ -1,13 +1,13 @@
 {
   "tag_name": "v2.2.0",
   "name": "Noor-e-Hidayah v2.2.0",
-  "published_at": "2026-12-02T13:47:10Z",
+  "published_at": "2026-12-02T15:21:01Z",
   "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.2.0",
   "body": "নূর-এ-হেদায়াহ v2.2.0: দ্রুততর অ্যাপ লোডিং, হালকা APK সাইজ, আরও স্মুথ ইউআই এবং কুরআন, নামাজের সময় ও ইসলামিক ফিচারগুলোতে সার্বিক পারফরম্যান্স ও স্ট্যাবিলিটি উন্নয়ন।\n\nNoor-e-Hidayah v2.2.0: Faster app startup, lighter APK size, smoother UI polish, and overall stability improvements across Quran, Prayer Times, and Daily Tools.",
   "assets": [
     {
       "name": "Noor-e-Hidayah-v2.2.0.apk",
-      "size": 36346607,
+      "size": 36363475,
       "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk"
     }
   ]
