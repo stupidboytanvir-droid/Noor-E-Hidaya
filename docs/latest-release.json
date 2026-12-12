@@ -1,14 +1,14 @@
 {
-  "tag_name": "v2.2.0",
-  "name": "Noor-e-Hidayah v2.2.0",
-  "published_at": "2026-12-02T16:03:51Z",
-  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.2.0",
-  "body": "নূর-এ-হেদায়াহ v2.2.0: দ্রুততর অ্যাপ লোডিং, হালকা APK সাইজ, আরও স্মুথ ইউআই এবং কুরআন, নামাজের সময় ও ইসলামিক ফিচারগুলোতে সার্বিক পারফরম্যান্স ও স্ট্যাবিলিটি উন্নয়ন।\n\nNoor-e-Hidayah v2.2.0: Faster app startup, lighter APK size, smoother UI polish, and overall stability improvements across Quran, Prayer Times, and Daily Tools.",
+  "tag_name": "v2.3.0",
+  "name": "Noor-e-Hidayah v2.3.0",
+  "published_at": "2026-12-12T16:01:26Z",
+  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.3.0",
+  "body": "নূর-ই-হিদায়াহ v2.3.0 — রিজালুল ফজর ক্যাম্পেইন আপডেট: হোম পেজে ক্যাম্পেইন ব্যানার, ৫ ওয়াক্ত নামাজ ট্র্যাকার অটো-সিঙ্ক, নেটিভ হাজিরা ড্যাশবোর্ড ও মাসিক ক্যালেন্ডার, ব্যাকগ্রাউন্ড ও অফলাইন অটো-হাজিরা (GPS) এবং উন্নত অফলাইন স্থিতিশীলতা।\n\nNoor-e-Hidayah v2.3.0 — Rijalul Fajr Campaign Update: Home campaign banner (Chrome Custom Tabs), 5-waqt Prayer Tracker auto-sync, native attendance dashboard & monthly calendar, battery-efficient background/offline GPS auto-attendance, and Android 10+ location permission flow.",
   "assets": [
     {
-      "name": "Noor-e-Hidayah-v2.2.0.apk",
-      "size": 36363475,
-      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.2.0/Noor-e-Hidayah-v2.2.0.apk"
+      "name": "Noor-e-Hidayah-v2.3.0.apk",
+      "size": 36478270,
+      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.3.0/Noor-e-Hidayah-v2.3.0.apk"
     }
   ]
 }
