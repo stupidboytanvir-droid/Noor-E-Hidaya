@@ -1,14 +1,14 @@
 {
-  "tag_name": "v2.4.1",
-  "name": "Noor-e-Hidayah v2.4.1",
-  "published_at": "2026-12-13T09:41:45Z",
-  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.4.1",
-  "body": "নূর-ই-হিদায়াহ v2.4.1 — সিঙ্ক ও এআই আপডেট: রিজালুল ফজর ওয়েবসাইট, অটো-হাজিরা ও অ্যাপের সব আমল ট্র্যাকারে ২-মুখী লাইভ নামাজ সিঙ্ক, হোম পেজের নামাজের সময়সূচিতে জামাত/আদায় সবুজ ব্যাজ এবং নূর ইসলামিক এআই সহকারীর রিলিজ বিল্ড (ProGuard/Backend) সমস্যার সমাধান।\n\nNoor-e-Hidayah v2.4.1 — Sync & AI Update: Real-time 2-way prayer sync across Rijalul Fajr website, GPS auto-attendance, Home banner, and all in-app Amal trackers; live green Jamaat/Prayed badges on the Home prayer schedule; plus Noor Islamic AI Assistant release-build (ProGuard/Backend) fix.",
+  "tag_name": "v2.4.2",
+  "name": "Noor-e-Hidayah v2.4.2",
+  "published_at": "2026-12-13T10:05:45Z",
+  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.4.2",
+  "body": "নূর-ই-হিদায়াহ v2.4.2 — সিঙ্ক ও আপডেট ফিক্স: রিজালুল ফজর মেম্বারদের জন্য দৈনিক ইবাদতের স্ট্রিক ও টুলসের আমল ট্র্যাকারে ৫ ওয়াক্ত নামাজ অটো-সিঙ্ক লক (অন্যান্য আমল আগের মতোই ম্যানুয়াল) এবং ইন-অ্যাপ আপডেট চেকারে ক্যাশ-বাস্টার যুক্ত করা হয়েছে।\n\nNoor-e-Hidayah v2.4.2 — Sync & Update Fix: Read-only 5-waqt prayer lock in Daily Ibadah Streak and Tools Amal Tracker for Rijalul Fajr members (one-way cloud auto-sync while keeping non-prayer amals toggleable), plus instant cache-busted in-app update detection.",
   "assets": [
     {
-      "name": "Noor-e-Hidayah-v2.4.1.apk",
-      "size": 37541397,
-      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.1/Noor-e-Hidayah-v2.4.1.apk"
+      "name": "Noor-e-Hidayah-v2.4.2.apk",
+      "size": 37557785,
+      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.2/Noor-e-Hidayah-v2.4.2.apk"
     }
   ]
 }
