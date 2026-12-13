@@ -1,14 +1,14 @@
 {
-  "tag_name": "v2.4.0",
-  "name": "Noor-e-Hidayah v2.4.0",
-  "published_at": "2026-12-13T09:11:51Z",
-  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.4.0",
-  "body": "নূর-ই-হিদায়াহ v2.4.0 — বড় আপডেট: নতুন অ্যাপ লোগো ও রিজালুল ফজর ব্যানার, হোম পেজেই লাইভ ৫ ওয়াক্ত হাজিরা (জামাত ও একাকী), ৫-ডট হাজিরা ক্যালেন্ডার, ঋণ ও লেনদেন খাতা আপগ্রেড (সময়সীমা, রিমাইন্ডার, আংশিক পরিশোধ, ফ্রি WhatsApp/SMS), Telegram ও Facebook লিংক এবং এআই ও অটো-এসএমএস বাগ ফিক্স।\n\nNoor-e-Hidayah v2.4.0 — Major Update: New app logo & premium Rijalul Fajr banner above prayer times, live 5-waqt Jamaat/Alone attendance buttons with strict points & streak sync, 5-dot attendance calendar, Debt/Loan Ledger upgrade (due date, reminders, partial payments, free WhatsApp & SMS templates), updated Telegram & Facebook links, plus Noor AI App Check and Auto-SMS READ_CALL_LOG fixes.",
+  "tag_name": "v2.4.1",
+  "name": "Noor-e-Hidayah v2.4.1",
+  "published_at": "2026-12-13T09:41:45Z",
+  "html_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/tag/v2.4.1",
+  "body": "নূর-ই-হিদায়াহ v2.4.1 — সিঙ্ক ও এআই আপডেট: রিজালুল ফজর ওয়েবসাইট, অটো-হাজিরা ও অ্যাপের সব আমল ট্র্যাকারে ২-মুখী লাইভ নামাজ সিঙ্ক, হোম পেজের নামাজের সময়সূচিতে জামাত/আদায় সবুজ ব্যাজ এবং নূর ইসলামিক এআই সহকারীর রিলিজ বিল্ড (ProGuard/Backend) সমস্যার সমাধান।\n\nNoor-e-Hidayah v2.4.1 — Sync & AI Update: Real-time 2-way prayer sync across Rijalul Fajr website, GPS auto-attendance, Home banner, and all in-app Amal trackers; live green Jamaat/Prayed badges on the Home prayer schedule; plus Noor Islamic AI Assistant release-build (ProGuard/Backend) fix.",
   "assets": [
     {
-      "name": "Noor-e-Hidayah-v2.4.0.apk",
-      "size": 37508633,
-      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.0/Noor-e-Hidayah-v2.4.0.apk"
+      "name": "Noor-e-Hidayah-v2.4.1.apk",
+      "size": 37541397,
+      "browser_download_url": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.1/Noor-e-Hidayah-v2.4.1.apk"
     }
   ]
 }
