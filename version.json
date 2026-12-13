@@ -1,19 +1,19 @@
 {
-  "versionName": "2.4.2",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.2/Noor-e-Hidayah-v2.4.2.apk",
-  "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.2/Noor-e-Hidayah-v2.4.2.apk",
-  "releaseNotes": "নূর-ই-হিদায়াহ v2.4.2 — সিঙ্ক ও আপডেট ফিক্স: রিজালুল ফজর মেম্বারদের জন্য দৈনিক ইবাদতের স্ট্রিক ও টুলসের আমল ট্র্যাকারে ৫ ওয়াক্ত নামাজ অটো-সিঙ্ক লক (অন্যান্য আমল আগের মতোই ম্যানুয়াল) এবং ইন-অ্যাপ আপডেট চেকারে ক্যাশ-বাস্টার যুক্ত করা হয়েছে।",
-  "releaseNotesEn": "Noor-e-Hidayah v2.4.2 — Sync & Update Fix: Read-only 5-waqt prayer lock in Daily Ibadah Streak and Tools Amal Tracker for Rijalul Fajr members (one-way cloud auto-sync while keeping non-prayer amals toggleable), plus instant cache-busted in-app update detection.",
-  "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.2 — সিঙ্ক ও আপডেট ফিক্স: রিজালুল ফজর মেম্বারদের জন্য দৈনিক ইবাদতের স্ট্রিক ও টুলসের আমল ট্র্যাকারে ৫ ওয়াক্ত নামাজ অটো-সিঙ্ক লক (অন্যান্য আমল আগের মতোই ম্যানুয়াল) এবং ইন-অ্যাপ আপডেট চেকারে ক্যাশ-বাস্টার যুক্ত করা হয়েছে।",
+  "versionName": "2.4.3",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.3/Noor-e-Hidayah-v2.4.3.apk",
+  "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.3/Noor-e-Hidayah-v2.4.3.apk",
+  "releaseNotes": "নূর-ই-হিদায়াহ v2.4.3 — অটো-হাজিরা (GPS) ও অফলাইন সিঙ্ক আপডেট: ১০০% ওয়েবসাইট-সম্মত ৫ ওয়াক্তের ব্যাকগ্রাউন্ড ও লক-স্ক্রিন GPS অটো-হাজিরা ইঞ্জিন, সম্পূর্ণ অফলাইন হাজিরা ও অটো-সিঙ্ক কিউ এবং ড্যাশবোর্ডে লাইভ দূরত্ব, ডুয়েল প্রোগ্রেস ও GPS চেক বাটন।",
+  "releaseNotesEn": "Noor-e-Hidayah v2.4.3 — GPS Auto-Attendance & Offline Sync Update: 100% website-parity Rijalul Fajr GPS auto-attendance engine with background/screen-locked waqt-window tracking, full offline attendance queue with automatic cloud sync, and live GPS distance/dwell diagnostics.",
+  "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.3 — অটো-হাজিরা (GPS) ও অফলাইন সিঙ্ক আপডেট: ১০০% ওয়েবসাইট-সম্মত ৫ ওয়াক্তের ব্যাকগ্রাউন্ড ও লক-স্ক্রিন GPS অটো-হাজিরা ইঞ্জিন, সম্পূর্ণ অফলাইন হাজিরা ও অটো-সিঙ্ক কিউ এবং ড্যাশবোর্ডে লাইভ দূরত্ব, ডুয়েল প্রোগ্রেস ও GPS চেক বাটন।",
   "mandatoryAfterDismissals": 3,
   "publicRelease": {
-    "versionName": "2.4.2",
-    "versionCode": 41,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.2/Noor-e-Hidayah-v2.4.2.apk",
-    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.2/Noor-e-Hidayah-v2.4.2.apk",
-    "releaseNotesEn": "Noor-e-Hidayah v2.4.2 — Sync & Update Fix: Read-only 5-waqt prayer lock in Daily Ibadah Streak and Tools Amal Tracker for Rijalul Fajr members (one-way cloud auto-sync while keeping non-prayer amals toggleable), plus instant cache-busted in-app update detection.",
-    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.2 — সিঙ্ক ও আপডেট ফিক্স: রিজালুল ফজর মেম্বারদের জন্য দৈনিক ইবাদতের স্ট্রিক ও টুলসের আমল ট্র্যাকারে ৫ ওয়াক্ত নামাজ অটো-সিঙ্ক লক (অন্যান্য আমল আগের মতোই ম্যানুয়াল) এবং ইন-অ্যাপ আপডেট চেকারে ক্যাশ-বাস্টার যুক্ত করা হয়েছে।",
+    "versionName": "2.4.3",
+    "versionCode": 42,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.3/Noor-e-Hidayah-v2.4.3.apk",
+    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.3/Noor-e-Hidayah-v2.4.3.apk",
+    "releaseNotesEn": "Noor-e-Hidayah v2.4.3 — GPS Auto-Attendance & Offline Sync Update: 100% website-parity Rijalul Fajr GPS auto-attendance engine with background/screen-locked waqt-window tracking, full offline attendance queue with automatic cloud sync, and live GPS distance/dwell diagnostics.",
+    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.3 — অটো-হাজিরা (GPS) ও অফলাইন সিঙ্ক আপডেট: ১০০% ওয়েবসাইট-সম্মত ৫ ওয়াক্তের ব্যাকগ্রাউন্ড ও লক-স্ক্রিন GPS অটো-হাজিরা ইঞ্জিন, সম্পূর্ণ অফলাইন হাজিরা ও অটো-সিঙ্ক কিউ এবং ড্যাশবোর্ডে লাইভ দূরত্ব, ডুয়েল প্রোগ্রেস ও GPS চেক বাটন।",
     "mandatoryAfterDismissals": 3
   }
 }
