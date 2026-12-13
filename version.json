@@ -1,19 +1,19 @@
 {
-  "versionName": "2.3.0",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.3.0/Noor-e-Hidayah-v2.3.0.apk",
-  "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.3.0/Noor-e-Hidayah-v2.3.0.apk",
-  "releaseNotes": "নূর-ই-হিদায়াহ v2.3.0 — রিজালুল ফজর ক্যাম্পেইন আপডেট: হোম পেজে ক্যাম্পেইন ব্যানার, ৫ ওয়াক্ত নামাজ ট্র্যাকার অটো-সিঙ্ক, নেটিভ হাজিরা ড্যাশবোর্ড ও মাসিক ক্যালেন্ডার, ব্যাকগ্রাউন্ড ও অফলাইন অটো-হাজিরা (GPS) এবং উন্নত অফলাইন স্থিতিশীলতা।",
-  "releaseNotesEn": "Noor-e-Hidayah v2.3.0 — Rijalul Fajr Campaign Update: Home campaign banner (Chrome Custom Tabs), 5-waqt Prayer Tracker auto-sync, native attendance dashboard & monthly calendar, battery-efficient background/offline GPS auto-attendance, and Android 10+ location permission flow.",
-  "releaseNotesBn": "নূর-ই-হিদায়াহ v2.3.0 — রিজালুল ফজর ক্যাম্পেইন আপডেট: হোম পেজে ক্যাম্পেইন ব্যানার, ৫ ওয়াক্ত নামাজ ট্র্যাকার অটো-সিঙ্ক, নেটিভ হাজিরা ড্যাশবোর্ড ও মাসিক ক্যালেন্ডার, ব্যাকগ্রাউন্ড ও অফলাইন অটো-হাজিরা (GPS) এবং উন্নত অফলাইন স্থিতিশীলতা।",
+  "versionName": "2.4.0",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.0/Noor-e-Hidayah-v2.4.0.apk",
+  "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.0/Noor-e-Hidayah-v2.4.0.apk",
+  "releaseNotes": "নূর-ই-হিদায়াহ v2.4.0 — বড় আপডেট: নতুন অ্যাপ লোগো ও রিজালুল ফজর ব্যানার, হোম পেজেই লাইভ ৫ ওয়াক্ত হাজিরা (জামাত ও একাকী), ৫-ডট হাজিরা ক্যালেন্ডার, ঋণ ও লেনদেন খাতা আপগ্রেড (সময়সীমা, রিমাইন্ডার, আংশিক পরিশোধ, ফ্রি WhatsApp/SMS), Telegram ও Facebook লিংক এবং এআই ও অটো-এসএমএস বাগ ফিক্স।",
+  "releaseNotesEn": "Noor-e-Hidayah v2.4.0 — Major Update: New app logo & premium Rijalul Fajr banner above prayer times, live 5-waqt Jamaat/Alone attendance buttons with strict points & streak sync, 5-dot attendance calendar, Debt/Loan Ledger upgrade (due date, reminders, partial payments, free WhatsApp & SMS templates), updated Telegram & Facebook links, plus Noor AI App Check and Auto-SMS READ_CALL_LOG fixes.",
+  "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.0 — বড় আপডেট: নতুন অ্যাপ লোগো ও রিজালুল ফজর ব্যানার, হোম পেজেই লাইভ ৫ ওয়াক্ত হাজিরা (জামাত ও একাকী), ৫-ডট হাজিরা ক্যালেন্ডার, ঋণ ও লেনদেন খাতা আপগ্রেড (সময়সীমা, রিমাইন্ডার, আংশিক পরিশোধ, ফ্রি WhatsApp/SMS), Telegram ও Facebook লিংক এবং এআই ও অটো-এসএমএস বাগ ফিক্স।",
   "mandatoryAfterDismissals": 3,
   "publicRelease": {
-    "versionName": "2.3.0",
-    "versionCode": 38,
-    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.3.0/Noor-e-Hidayah-v2.3.0.apk",
-    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.3.0/Noor-e-Hidayah-v2.3.0.apk",
-    "releaseNotesEn": "Noor-e-Hidayah v2.3.0 — Rijalul Fajr Campaign Update: Home campaign banner (Chrome Custom Tabs), 5-waqt Prayer Tracker auto-sync, native attendance dashboard & monthly calendar, battery-efficient background/offline GPS auto-attendance, and Android 10+ location permission flow.",
-    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.3.0 — রিজালুল ফজর ক্যাম্পেইন আপডেট: হোম পেজে ক্যাম্পেইন ব্যানার, ৫ ওয়াক্ত নামাজ ট্র্যাকার অটো-সিঙ্ক, নেটিভ হাজিরা ড্যাশবোর্ড ও মাসিক ক্যালেন্ডার, ব্যাকগ্রাউন্ড ও অফলাইন অটো-হাজিরা (GPS) এবং উন্নত অফলাইন স্থিতিশীলতা।",
+    "versionName": "2.4.0",
+    "versionCode": 39,
+    "apkUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.0/Noor-e-Hidayah-v2.4.0.apk",
+    "downloadUrl": "https://github.com/stupidboytanvir-droid/Noor-E-Hidaya/releases/download/v2.4.0/Noor-e-Hidayah-v2.4.0.apk",
+    "releaseNotesEn": "Noor-e-Hidayah v2.4.0 — Major Update: New app logo & premium Rijalul Fajr banner above prayer times, live 5-waqt Jamaat/Alone attendance buttons with strict points & streak sync, 5-dot attendance calendar, Debt/Loan Ledger upgrade (due date, reminders, partial payments, free WhatsApp & SMS templates), updated Telegram & Facebook links, plus Noor AI App Check and Auto-SMS READ_CALL_LOG fixes.",
+    "releaseNotesBn": "নূর-ই-হিদায়াহ v2.4.0 — বড় আপডেট: নতুন অ্যাপ লোগো ও রিজালুল ফজর ব্যানার, হোম পেজেই লাইভ ৫ ওয়াক্ত হাজিরা (জামাত ও একাকী), ৫-ডট হাজিরা ক্যালেন্ডার, ঋণ ও লেনদেন খাতা আপগ্রেড (সময়সীমা, রিমাইন্ডার, আংশিক পরিশোধ, ফ্রি WhatsApp/SMS), Telegram ও Facebook লিংক এবং এআই ও অটো-এসএমএস বাগ ফিক্স।",
     "mandatoryAfterDismissals": 3
   }
 }
