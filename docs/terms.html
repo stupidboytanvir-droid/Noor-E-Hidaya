@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#030707" />
+
+  <title>Terms of Service — Noor-e-Hidayah (নূর-ই-হিদায়াহ)</title>
+  <meta name="description" content="Official Terms of Service for the Noor-e-Hidayah (নূর-ই-হিদায়াহ) Android mobile application and its official administrator content studio." />
+  <meta name="author" content="Tanvir — Noor-e-Hidayah" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="canonical" href="https://stupidboytanvir-droid.github.io/Noor-E-Hidaya/terms.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Noor-e-Hidayah — নূর-ই-হিদায়াহ" />
+  <meta property="og:url" content="https://stupidboytanvir-droid.github.io/Noor-E-Hidaya/terms.html" />
+  <meta property="og:title" content="Terms of Service — Noor-e-Hidayah (নূর-ই-হিদায়াহ)" />
+  <meta property="og:description" content="Official Terms of Service governing the Noor-e-Hidayah mobile app and official admin content studio." />
+  <meta property="og:image" content="https://stupidboytanvir-droid.github.io/Noor-E-Hidaya/assets/app-icon.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-header-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 0;
+    }
+
+    .legal-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .legal-brand:hover {
+      color: var(--gold-bright);
+    }
+
+    .legal-brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-hairline);
+    }
+
+    .legal-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .legal-nav-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.48rem 0.95rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+      background: rgba(13, 26, 24, 0.75);
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .legal-nav-link:hover,
+    .legal-nav-link--active {
+      color: var(--gold-bright);
+      border-color: var(--border-strong);
+      background: rgba(229, 193, 88, 0.1);
+    }
+
+    .legal-main {
+      padding: 2.5rem 0 4rem;
+    }
+
+    .legal-shell {
+      max-width: 840px;
+      margin-inline: auto;
+      background: linear-gradient(180deg, rgba(13, 26, 24, 0.94), rgba(8, 17, 16, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .legal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gold-bright);
+      background: var(--gold-glow);
+      border: 1px solid var(--gold-hairline);
+      margin-bottom: 1rem;
+    }
+
+    .legal-title {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 3.6vw, 2.45rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .legal-subtitle {
+      margin: 0 0 1.25rem;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .legal-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding: 0.95rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(6, 16, 15, 0.85);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      margin-bottom: 2rem;
+    }
+
+    .legal-meta strong {
+      color: var(--text-primary);
+    }
+
+    .legal-section {
+      padding-top: 1.5rem;
+      margin-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .legal-section:first-of-type {
+      padding-top: 0;
+      margin-top: 0;
+      border-top: none;
+    }
+
+    .legal-section h2 {
+      margin: 0 0 0.7rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    .legal-section p {
+      margin: 0 0 0.85rem;
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+    }
+
+    .legal-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-section ul {
+      margin: 0.4rem 0 0.95rem;
+      padding-left: 1.3rem;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .legal-section li {
+      margin-bottom: 0.45rem;
+    }
+
+    .legal-callout {
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-md);
+      background: rgba(229, 193, 88, 0.08);
+      border: 1px solid var(--gold-hairline);
+      color: var(--text-primary);
+      font-size: 0.94rem;
+      margin: 0.9rem 0;
+    }
+
+    .legal-callout strong {
+      color: var(--gold-bright);
+    }
+
+    @media (max-width: 640px) {
+      .legal-header-nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container legal-header-nav">
+      <a href="index.html" class="legal-brand" aria-label="Noor-e-Hidayah Home">
+        <img src="assets/app-icon.jpg" alt="Noor-e-Hidayah icon" width="38" height="38" />
+        <span>Noor-e-Hidayah — নূর-ই-হিদায়াহ</span>
+      </a>
+      <nav class="legal-nav-links" aria-label="Legal Navigation">
+        <a href="index.html" class="legal-nav-link">Home</a>
+        <a href="terms.html" class="legal-nav-link legal-nav-link--active" aria-current="page">Terms of Service</a>
+        <a href="privacy.html" class="legal-nav-link">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container">
+      <article class="legal-shell">
+        <div class="legal-badge">Official Legal Document</div>
+        <h1 class="legal-title">Terms of Service</h1>
+        <p class="legal-subtitle">
+          Noor-e-Hidayah (নূর-ই-হিদায়াহ) Android Application &amp; Official Admin Content Studio
+        </p>
+
+        <div class="legal-meta">
+          <span><strong>Effective Date:</strong> December 15, 2026</span>
+          <span><strong>Publisher:</strong> Tanvir — Noor-e-Hidayah</span>
+          <span><strong>Contact:</strong> <a href="mailto:stupidboytanvir@gmail.com">stupidboytanvir@gmail.com</a></span>
+        </div>
+
+        <section class="legal-section">
+          <h2>1. Acceptance of Terms &amp; Scope</h2>
+          <p>
+            By downloading, installing, accessing, or using the <strong>Noor-e-Hidayah (নূর-ই-হিদায়াহ)</strong> mobile application (package <code>com.aistudio.noorehidayah.mvyqwa</code>), its official website, or its authorized internal administrator companion application (<strong>Noor Admin Studio</strong>, package <code>com.aistudio.noorehidayah.mvyqwa.admin</code>), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please discontinue use of the application and related services.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. Description of Services</h2>
+          <p>
+            Noor-e-Hidayah is a free Islamic companion application for Android designed to assist users with daily worship and personal organization, including global prayer times, Mosque Mode (auto-silent and optional SMS reply), Qibla compass, Al-Quran reading and audio recitations, verified Du'a and Ruqyah collections, Daily Hadith, Tasbih counter, personal Haolat (loan) tracking, and custom visual themes.
+          </p>
+          <p>
+            The companion <strong>Noor Admin Studio</strong> is a private, administrator-only content management and publishing studio used exclusively by authorized project maintainers to prepare, verify, and publish official Islamic educational announcements, reels, and app updates to Noor-e-Hidayah's official social channels.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. Acceptable Use</h2>
+          <p>You agree to use Noor-e-Hidayah lawfully, respectfully, and solely for its intended personal devotional and educational purposes. You must not:</p>
+          <ul>
+            <li>Modify, repackage, or redistribute tampered copies of the Noor-e-Hidayah APK under the official name or branding.</li>
+            <li>Attempt to gain unauthorized access to administrator features, backend databases, API credentials, or official social publishing accounts.</li>
+            <li>Use the application, its feedback channels, or its optional Mosque Mode SMS feature to send spam, harassment, unlawful content, or unsolicited commercial messages.</li>
+            <li>Interfere with or disrupt the integrity, security, or normal operation of Firebase telemetry endpoints, GitHub Releases distribution, or linked third-party APIs.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. Intellectual Property</h2>
+          <p>
+            The Noor-e-Hidayah brand name, logo, user interface design, custom themes, illustrations, curated Bangla and English explanations, and original source code are owned by the Noor-e-Hidayah project maintainer (Tanvir) and protected under applicable copyright and intellectual property laws.
+          </p>
+          <p>
+            Classical Islamic texts—including the Arabic script of the Holy Quran and traditional Hadith narrations—belong to the shared heritage of Islamic scholarship and are presented with scholarly reverence and source attribution. Third-party open-source libraries used within the application remain governed by their respective licenses.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. Religious Content &amp; Prayer Time Disclaimer</h2>
+          <div class="legal-callout">
+            <strong>Informational &amp; Devotional Guidance Only:</strong> Noor-e-Hidayah strives for high authenticity by sourcing Quranic verses, Du'as, and Hadith from established classical works (such as Al-Quran, Sahih al-Bukhari, and Sahih Muslim). However, the app and any automated summaries or daily reminders do <strong>not</strong> constitute a formal Islamic legal ruling (<em>Fatwa</em>), scholarly verdict, or medical advice.
+          </div>
+          <p>
+            For binding religious rulings, personal fiqh matters, or specialized scholarly questions, please consult a qualified Islamic scholar (<em>Mufti</em> or <em>Alim</em>). Similarly, while astronomical prayer times and Qibla bearings are calculated using standard global methods, minor variations can occur due to local moon-sighting, elevation, sensor calibration, or regional masjid conventions; please verify critical timings (such as Fajr and Maghrib during Ramadan) with your local mosque or Islamic authority.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>6. Third-Party Services &amp; Official API Integrations</h2>
+          <p>
+            Noor-e-Hidayah interacts with select third-party platforms solely to deliver core features:
+          </p>
+          <ul>
+            <li><strong>GitHub Releases:</strong> Official APK distribution and in-app update verification.</li>
+            <li><strong>Google Firebase:</strong> Optional crash/performance telemetry, app version configuration, and user-submitted reviews.</li>
+            <li><strong>Official Social Publishing APIs (Administrator-Only):</strong> Noor Admin Studio integrates with official developer APIs—including the <strong>TikTok Login Kit &amp; Content Posting API</strong>, Meta Graph API, YouTube Data API, and Telegram Bot API—strictly for authorized administrators publishing official Noor-e-Hidayah content. Use of these integrations is additionally governed by the respective third-party platform terms (including TikTok's Terms of Service and Community Guidelines).</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+          <p>
+            Noor-e-Hidayah is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied, including uninterrupted availability, absolute device-sensor precision, or compatibility with every Android hardware configuration.
+          </p>
+          <p>
+            To the fullest extent permitted by applicable law, the Noor-e-Hidayah maintainer shall not be liable for any indirect, incidental, consequential, or special damages arising from your use of or inability to use the app, including missed alarms, silent-mode behavior, carrier SMS charges incurred from optional Mosque Mode replies, or loss of locally stored device data.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>8. Updates &amp; Changes to These Terms</h2>
+          <p>
+            We may update these Terms from time to time to reflect app improvements, security enhancements, or platform compliance requirements. Any updates will be published on this page with an updated Effective Date. Continued use of Noor-e-Hidayah after changes take effect constitutes acceptance of the revised Terms.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>9. Contact Information</h2>
+          <p>
+            If you have questions regarding these Terms of Service, religious content corrections, or official platform integrations, please contact us:
+          </p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:stupidboytanvir@gmail.com">stupidboytanvir@gmail.com</a></li>
+            <li><strong>Official Website:</strong> <a href="https://stupidboytanvir-droid.github.io/Noor-E-Hidaya/">https://stupidboytanvir-droid.github.io/Noor-E-Hidaya/</a></li>
+            <li><strong>GitHub Repository:</strong> <a href="https://github.com/stupidboytanvir-droid/Noor-E-Hidaya" target="_blank" rel="noopener noreferrer">github.com/stupidboytanvir-droid/Noor-E-Hidaya</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/app-icon.jpg" alt="Noor-e-Hidayah icon" class="brand-icon" width="36" height="36" />
+        <span>Noor-e-Hidayah — নূর-ই-হিদায়াহ</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Links">
+        <a href="index.html">Home</a>
+        <a href="terms.html" aria-current="page">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/stupidboytanvir-droid/Noor-E-Hidaya" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </nav>
+
+      <p class="footer-copy">
+        © 2026 Noor-e-Hidayah (নূর-ই-হিদায়াহ). All rights reserved.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
